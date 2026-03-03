@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pedro Lima Dev | Portfólio </title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
+
+/* ===== MENU ===== */
+nav {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+/* ===== SISTEMA SPA ===== */
+section {
+    display: none;
+    min-height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 40px 20px;
+}
+
+section:target {
+    display: flex;
+}
+
+body:not(:has(section:target)) #inicio {
+    display: flex;
+}
+
+/* ===== INÍCIO ===== */
+#inicio h1 {
+    font-size: 50px;
+}
+
+#inicio span {
+    background-clip: linear-gradient(90deg, #8a2be2, #c084fc);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+#inicio p {
+    margin-top: 20px;
+    color: #aaa;
+    font-size: 18px;
+}
+
+/* ===== PROJETOS ===== */
+.container-projetos {
+    max-width: 1200px;
+}
+
+.container-projetos h1 {
+    font-size: 50px;
+}
+
+.container-projetos h1 span {
+    background-clip: linear-gradient(90deg, #8a2be2, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.container-projetos p {
+    margin: 20px 0 60px;
+    color: #aaa;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    padding: 35px;
+    width: 300px;
+    border-radius: 20px;
+    border: 1px solid rgba(138,43,226,0.3);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 30px rgba(138,43,226,0.6);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+.card a {
+    text-decoration: none;
+    color: #c084fc;
+    font-weight: bold;
+}
+
+/* ===== CONTATO ===== */
+.blur-bg {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, #8a2be2 0%, transparent 70%);
+    filter: blur(120px);
+    opacity: 0.4;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0px); }
+    50% { transform: translateY(-30px); }
+}
+
+.container-contato {
+    position: relative;
+    z-index: 2;
+}
+
+.container-contato h1 {
+    font-size: 50px;
+}
+
+.container-contato h1 span {
+    background-clip: linear-gradient(90deg, #8a2be2, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.container-contato p {
+    margin: 20px 0 40px;
+    color: #aaa;
+}
+
+.icones {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.icones a {
+    color: #c084fc;
+    transition: 0.3s ease;
+}
+
+.icones a:hover {
+    transform: translateY(-6px) scale(1.2);
+    text-shadow: 0 0 15px #8a2be2;
+}
+
+.btn {
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(90deg, #8a2be2, #5f00cc);
+    box-shadow: 0 0 20px rgba(138,43,226,0.6);
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(138,43,226,0.9);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#inicio">Início</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<!-- INÍCIO -->
+<section id="inicio">
+    <div>
+        <h1>Seja Bem-vindo!</span></h1>
+        <p>Desenvolvedor focado em criar experiências modernas e profissionais.</p>
+        <p>Atualmente tenho 21 anos, e cada dia estou disposto a aprender mais. Espero que eu possa te ajudar!</p>
+    </div>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos">
+    <div class="container-projetos">
+        <h1>Meus Projetos</span></h1>
+        <p>Alguns trabalhos recentes desenvolvidos por mim.</p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Projeto 1</h3>
+                <p>Landing page moderna com design responsivo.</p>
+                <a href="#">Ver Projeto</a>
+            </div>
+
+            <div class="card">
+                <h3>Projeto 2</h3>
+                <p>Sistema web com layout premium e animações suaves.</p>
+                <a href="#">Ver Projeto</a>
+            </div>
+
+            <div class="card">
+                <h3>Projeto 3</h3>
+                <p>Portfólio profissional estilo dark premium.</p>
+                <a href="#">Ver Projeto</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+    <div class="blur-bg"></div>
+
+    <div class="container-contato">
+        <h1>Entre em Contato</span></h1>
+        <p>Escolha a melhor forma para falarmos sobre seu projeto.</p>
+
+        <div class="icones">
+            <a href="htpps://wa.me/5511953659406" target="blank">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="mailto:pedrolima05.contato@gmail.com">
+                <i class="fas fa-envelope"></i>
+         </a>
+            <a href="https://github.com/peuzadaGG" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+
+        <a href="#" class="btn">Solicitar Orçamento</a>
+    </div>
+</section>
+
+</body>
+</html>
